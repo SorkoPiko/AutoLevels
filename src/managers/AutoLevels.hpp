@@ -1,5 +1,7 @@
 #ifndef AUTOLEVELS_HPP
 #define AUTOLEVELS_HPP
+#include <Geode/Prelude.hpp>
+#include <vector>
 
 using namespace geode::prelude;
 
