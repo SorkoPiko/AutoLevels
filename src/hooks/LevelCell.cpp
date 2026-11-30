@@ -1,4 +1,6 @@
 #include <Geode/modify/LevelCell.hpp>
+#include <Geode/binding/GJDifficultySprite.hpp>
+#include <Geode/binding/GJGameLevel.hpp>
 #include "../managers/AutoLevels.hpp"
 
 using namespace geode::prelude;
